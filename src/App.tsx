@@ -1,13 +1,13 @@
 import './App.css'
-import { Cachorro } from './models/Cachorro';
+import {Hamster} from './models/Hamster';
 
 function App() {
-  const rex = new Cachorro('Rex');
+  const hamster = new Hamster('Hammy');
 
   return (
     <div>
-      <p>{rex.emitirSom()}</p>
-      <p>{rex.correr()}</p>
+      <p>{hamster.emitirSom()}</p>
+      <p>{hamster.CommerSemente()}</p>
     </div>
   );
 }
